@@ -1,0 +1,6 @@
+{
+  "name": "VENTO166LOSREYESLAPAZ",
+  "description": "Dashboard Gerencial y sistema de gestión de ventas e inventario para Vento 166 Los Reyes La Paz",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
